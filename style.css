@@ -1,0 +1,250 @@
+body {
+    background-color: lightblue;
+    margin: 0 40px;
+    min-height: 800px; 
+    display: flex;
+    flex-direction: column;
+    font-family: 'Arial', sans-serif;
+}
+main {
+    min-height: 600px; 
+}
+
+
+h1 {
+    color: rgb(19, 18, 18);
+    text-align: center;
+}
+
+p {
+    font-family: Verdana, sans-serif;
+    max-width: 700px;
+    margin: 20px auto;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+article p {
+    font-family: 'Verdana', 'Arial', sans-serif;
+    font-size: 18px;
+    color: #333;
+    text-indent: 20px;
+}
+
+
+article h2 {
+    margin-bottom: 15px;
+    color: #333;
+    font-size: 24px;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+
+nav ul li {
+    margin: 0 10px;
+}
+
+
+nav li a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    padding: 5px 10px;
+}
+
+nav li a:hover {
+    color: white;
+    background-color: rgb(19, 18, 18);
+    border-radius: 5px;
+}
+
+#Acceuil {
+    color: white;
+    background-color: rgb(19, 18, 18);
+    border-radius: 5px;
+}
+#ParAcad {
+    color: white;
+    background-color: rgb(19, 18, 18);
+    border-radius: 5px;
+}
+#contact {
+    color: white;
+    background-color: rgb(19, 18, 18);
+    border-radius: 5px;
+}
+#passions {
+    color: white;
+    background-color: rgb(19, 18, 18);
+    border-radius: 5px;
+}
+#me {
+    color: white;
+    background-color: rgb(19, 18, 18);
+    border-radius: 5px;
+}
+#stages {
+    color: white;
+    background-color: rgb(19, 18, 18);
+    border-radius: 5px;
+}
+#ci {
+    color: white;
+    background-color: rgb(19, 18, 18);
+    border-radius: 5px;
+}
+#quiz {
+    color: white;
+    background-color: rgb(19, 18, 18);
+    border-radius: 5px;
+}
+
+#iit {
+    color: white;
+    background-color: rgb(19, 18, 18);
+    border-radius: 5px;
+}
+section {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+section article {
+    margin: 0 10px;  
+}
+
+
+img {
+    border-radius: 10px;
+    float: right;
+}
+
+.profile {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.separateur {
+    border-color: rgb(6, 6, 92);
+}
+footer {
+    display: flex;
+    justify-content: center; 
+    align-items: center;     
+    padding: 20px;
+    background-color: #0b3c5d;
+}
+
+footer img {
+    width: 50px;
+    height: 50px;
+    background-color: white;
+    padding: 2px;
+    border-radius: 50%;
+}
+
+footer a + a img {
+    margin-left: 20px; 
+}
+
+
+.titre-accueil {
+    margin: 60px 0;   
+    text-align: center;
+}
+
+ul[type="disc"] {
+    padding-left: 20px;      
+    margin-bottom: 20px;     
+    max-width: 800px;        
+    margin-left: auto;
+    margin-right: auto;      
+}
+
+ul[type="disc"] li {
+    margin-bottom: 10px;     
+    line-height: 1.6;        
+    color: #333;           
+    font-size: 16px;        
+}
+
+
+section article h2 {
+    text-align: center;
+    color: #0b3c5d;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.stages {
+    max-width: 900px;
+    margin: 0 auto 40px auto;
+    padding: 0 10px;
+    display: block; 
+}
+
+.stage {
+    display: flex;
+    align-items: flex-start;
+    background-color: #f0f0f0;
+    padding: 15px 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.stage-img {
+    margin-right: 15px;
+}
+
+.stage img.logo-stage {
+    width: 80px;       
+    height: 80px;      
+    display: block;    
+    margin: auto;     
+    border-radius: 10px;
+}
+
+
+
+.stage h3 {
+    margin: 0 0 5px 0;
+    color: #333;
+    font-size: 18px;
+}
+
+.stage small {
+    font-size: 0.8em;
+    color: #090909;
+}
+
+.stage p {
+    margin: 5px 0 0 0;
+    color: #555;
+    line-height: 1.5;
+}
+
+.stage a {
+    color: #0b3c5d;
+    text-decoration: none;
+}
+
+.stage a:hover {
+    text-decoration: underline;
+}
+
+.etape a{
+    color: #0b3c5d;
+    text-decoration: none;
+}
+.etape a:hover {
+    text-decoration: underline;
+}
+

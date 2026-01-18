@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Quiz - Informatique Générale</title>
+</head>
+<body>
+    <header>
+        <h1>Quiz sur l'Informatique Générale</h1>
+        <nav>
+            <ul>
+                <li><a href="acceuil.html">Accueil</a></li>
+                <li><a href="ParAcad.html">Parcours académique</a></li>
+                <li><a href="CI.html">Compétences Informatiques</a></li>
+                <li><a href="Stages.html">Stages</a></li>
+                <li><a href="ME.html">Matières étudiées</a></li>
+                <li><a href="Passions.html">Mes Passions</a></li>
+                <li><a id="quiz" href="Quiz.html">Quiz</a></li>
+                <li><a href="Contact.html">Contact</a></li>
+                <li><a id="IIt" href="IIT_page.html">Témoignages</a></li>
+            </ul>
+        </nav>
+        <hr class="separateur">
+    </header>
+
+    <section id="quiz-section">
+        <form id="quiz-form">
+            <ol>
+                <li>
+                    <p>Qu'est-ce qu'un algorithme ?</p>
+                    <input type="radio" name="q1" value="a"> Un langage de programmation<br>
+                    <input type="radio" name="q1" value="b"> Une suite d'instructions pour résoudre un problème<br>
+                    <input type="radio" name="q1" value="c"> Un type de base de données<br>
+                    <input type="radio" name="q1" value="d"> Un composant matériel<br>
+                </li>
+                <li>
+                    <p>Quelle est la différence entre le matériel (hardware) et le logiciel (software) ?</p>
+                    <input type="radio" name="q2" value="a"> Le matériel est physique, le logiciel est virtuel<br>
+                    <input type="radio" name="q2" value="b"> Le logiciel est physique, le matériel est virtuel<br>
+                    <input type="radio" name="q2" value="c"> Ils sont identiques<br>
+                    <input type="radio" name="q2" value="d"> Le matériel est plus rapide<br>
+                </li>
+                <li>
+                    <p>Qu'est-ce que le HTML ?</p>
+                    <input type="radio" name="q3" value="a"> Un langage de programmation<br>
+                    <input type="radio" name="q3" value="b"> Un langage de balisage pour les pages web<br>
+                    <input type="radio" name="q3" value="c"> Un système d'exploitation<br>
+                    <input type="radio" name="q3" value="d"> Une base de données<br>
+                </li>
+                <li>
+                    <p>Quelle est la fonction principale d'un système d'exploitation ?</p>
+                    <input type="radio" name="q4" value="a"> Créer des programmes<br>
+                    <input type="radio" name="q4" value="b"> Gérer les ressources de l'ordinateur<br>
+                    <input type="radio" name="q4" value="c"> Stocker des données<br>
+                    <input type="radio" name="q4" value="d"> Naviguer sur internet<br>
+                </li>
+                <li>
+                    <p>Qu'est-ce qu'une variable en programmation ?</p>
+                    <input type="radio" name="q5" value="a"> Un nombre fixe<br>
+                    <input type="radio" name="q5" value="b"> Un conteneur pour stocker des données<br>
+                    <input type="radio" name="q5" value="c"> Une fonction<br>
+                    <input type="radio" name="q5" value="d"> Un type de boucle<br>
+                </li>
+                <li>
+                    <p>Quelle structure de données utilise le principe LIFO (Last In, First Out) ?</p>
+                    <input type="radio" name="q6" value="a"> File d'attente (Queue)<br>
+                    <input type="radio" name="q6" value="b"> Pile (Stack)<br>
+                    <input type="radio" name="q6" value="c"> Liste chaînée<br>
+                    <input type="radio" name="q6" value="d"> Arbre binaire<br>
+                </li>
+                <li>
+                    <p>Qu'est-ce que le cloud computing ?</p>
+                    <input type="radio" name="q7" value="a"> Un type de virus informatique<br>
+                    <input type="radio" name="q7" value="b"> L'utilisation de ressources informatiques via internet<br>
+                    <input type="radio" name="q7" value="c"> Un langage de programmation<br>
+                    <input type="radio" name="q7" value="d"> Un composant matériel<br>
+                </li>
+                <li>
+                    <p>Quelle est l'unité de base de stockage dans un ordinateur ?</p>
+                    <input type="radio" name="q8" value="a"> Le bit<br>
+                    <input type="radio" name="q8" value="b"> L'octet (byte)<br>
+                    <input type="radio" name="q8" value="c"> Le kilo-octet<br>
+                    <input type="radio" name="q8" value="d"> Le méga-octet<br>
+                </li>
+                <li>
+                    <p>Qu'est-ce qu'un réseau informatique ?</p>
+                    <input type="radio" name="q9" value="a"> Un groupe d'ordinateurs isolés<br>
+                    <input type="radio" name="q9" value="b"> Un ensemble d'ordinateurs interconnectés<br>
+                    <input type="radio" name="q9" value="c"> Un type de logiciel<br>
+                    <input type="radio" name="q9" value="d"> Un composant matériel<br>
+                </li>
+                <li>
+                    <p>Quelle est la différence entre Internet et le Web ?</p>
+                    <input type="radio" name="q10" value="a"> Ils sont identiques<br>
+                    <input type="radio" name="q10" value="b"> Internet est l'infrastructure, le Web est un service<br>
+                    <input type="radio" name="q10" value="c"> Le Web est plus ancien<br>
+                    <input type="radio" name="q10" value="d"> Internet est un logiciel<br>
+                </li>
+                <li>
+                    <p>Qu'est-ce que l'intelligence artificielle (IA) ?</p>
+                    <input type="radio" name="q11" value="a"> Un type de robot<br>
+                    <input type="radio" name="q11" value="b"> La simulation de l'intelligence humaine par des machines<br>
+                    <input type="radio" name="q11" value="c"> Un langage de programmation<br>
+                    <input type="radio" name="q11" value="d"> Un système d'exploitation<br>
+                </li>
+                <li>
+                    <p>Quelle est la fonction d'un antivirus ?</p>
+                    <input type="radio" name="q12" value="a"> Accélérer l'ordinateur<br>
+                    <input type="radio" name="q12" value="b"> Protéger contre les logiciels malveillants<br>
+                    <input type="radio" name="q12" value="c"> Stocker des fichiers<br>
+                    <input type="radio" name="q12" value="d"> Créer des programmes<br>
+                </li>
+            </ol>
+            <button type="button" onclick="submitQuiz()">Valider</button>
+        </form>
+    </section>
+
+    <div id="resultat" style="display:none;">
+        <h2>Résultats</h2>
+        <input type="text" id="score" readonly><br>
+       <textarea id="answers-heading" rows="4" cols="80" readonly></textarea>
+
+    </div>
+
+    <script>
+        function submitQuiz() {
+            const answers = {
+                q1: 'b', q2: 'a', q3: 'b', q4: 'b', q5: 'b', q6: 'b',
+                q7: 'b', q8: 'a', q9: 'b', q10: 'b', q11: 'b', q12: 'b'
+            };
+
+            const questions = 12;
+            let score = 0;
+            let personAnswer = {};
+
+            for (let i = 1; i <= questions; i++) {
+                let radios = document.getElementsByName('q'+i);
+                for (let r of radios) {
+                    if (r.checked) {
+                        personAnswer['q'+i] = r.value;
+                    }
+                }
+            }
+
+            for (let key in answers) {
+                if (personAnswer[key] === answers[key]) {
+                    score++;
+                }
+            }
+
+            document.getElementById('score').value = `Votre score : ${score} / 12`;
+
+            let answersText = 'Réponses correctes : ';
+            for (let key in answers) {
+                answersText += key + ': ' + answers[key] + ', ';
+            }
+            document.getElementById('answers-heading').value = answersText;
+
+            document.getElementById('quiz-section').style.display = 'none';
+            document.getElementById('resultat').style.display = 'block';
+        }
+    </script>
+
+    <footer>
+        <a href="https://www.facebook.com/" target="_blank"><img width="50" height="50" src="images/Facebook.png"></a>
+        <a href="https://www.instagram.com/" target="_blank"><img width="50" height="50" src="images/Instagram.jpg"></a>
+        <a href="https://web.whatsapp.com/" target="_blank"><img width="50" height="50" src="images/WhatsApp.jpg"></a>
+        <a href="https://github.com/" target="_blank"><img width="50" height="50" src="images/logo_github_1.png"></a>
+    </footer>
+</body>
+</html>
